@@ -19,7 +19,7 @@ public class Drink implements MenuItem {
     public Drink(String size, String flavor) {
         this.flavor = flavor;
         this.size = size;
-        
+
     }
     @Override
     public double getPrice() {
