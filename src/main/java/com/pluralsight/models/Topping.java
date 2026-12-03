@@ -10,10 +10,12 @@ public abstract class Topping {
         this.extra = extra;
         this.name = name;
     }
+
     // Returns true if the topping is an extra portion
     public boolean isExtra() {
         return extra;
     }
+
     // Returns the name of the topping portion
     public String getName() {
         return name;
@@ -21,4 +23,13 @@ public abstract class Topping {
 
     //? Each topping type calculates its own price
     public abstract double getPrice(int size);
+
+    @Override
+    public String toString() {
+        return extra
+                ? name + "(Extra)"
+                : name;
+
+    }
 }
+
