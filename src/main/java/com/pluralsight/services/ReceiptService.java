@@ -26,7 +26,7 @@ public class ReceiptService {
         StringBuilder receipt = new StringBuilder();
         receipt.append("""
                 =========================================
-                         LAZIZ DELI RECIEPT
+                         LAZIZ DELI RECEIPT
                 ========================================= 
                 
                 ITEMS:       
@@ -83,3 +83,5 @@ public class ReceiptService {
         }
 
     }
+
+}
